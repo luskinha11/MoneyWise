@@ -7664,3 +7664,348 @@ body:has(.pagina-conta) {
     outline: 2px solid #267a3c;
     outline-offset: 3px;
 }
+
+
+/* =========================================================
+   MONEYWISE - AJUSTES MOBILE DAS ATUALIZAÇÕES RECENTES
+========================================================= */
+
+@media (max-width: 850px) {
+    /* Destaque de investimentos na página inicial */
+    .home-investment-guide {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 34px 30px;
+        margin: 38px auto;
+    }
+
+    .home-investment-copy h2 {
+        max-width: 100%;
+        font-size: clamp(27px, 6vw, 34px);
+    }
+
+    .home-investment-steps {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .home-investment-step {
+        min-width: 0;
+        grid-template-columns: 1fr;
+        gap: 7px;
+        padding: 15px;
+    }
+
+    .home-investment-step > span {
+        grid-row: auto;
+    }
+
+    /* Página de investimentos */
+    .pagina-interna {
+        width: 92%;
+        padding-top: 35px;
+    }
+
+    .investment-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .investment-card {
+        min-height: 0;
+        padding: 25px;
+    }
+
+    .investment-card .numero {
+        margin-bottom: 20px;
+    }
+
+    .investir-etapas,
+    .investir-etapas-resumo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .investir-etapa {
+        min-width: 0;
+        padding: 22px;
+    }
+
+    .investir-etapa h3 {
+        font-size: 17px;
+    }
+
+    .investir-etapa p {
+        min-height: 0;
+    }
+
+    .investir-etapas-resumo .investir-etapa {
+        min-height: 190px;
+    }
+
+    .investir-bitcoin {
+        padding: 30px;
+    }
+
+    .investir-bitcoin::after {
+        right: 8px;
+        font-size: 130px;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Início */
+    .home-investment-guide {
+        width: 92%;
+        margin: 28px auto;
+        padding: 27px 21px;
+        gap: 22px;
+    }
+
+    .home-investment-copy h2 {
+        margin: 10px 0 13px;
+        font-size: 27px;
+        line-height: 1.18;
+    }
+
+    .home-investment-copy > p:not(.label) {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .home-investment-button {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        min-height: 46px;
+    }
+
+    .home-investment-steps {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .home-investment-step {
+        grid-template-columns: 30px minmax(0, 1fr);
+        column-gap: 10px;
+        padding: 13px 14px;
+    }
+
+    .home-investment-step > span {
+        grid-row: span 2;
+        align-self: start;
+        padding-top: 2px;
+    }
+
+    .home-investment-step strong {
+        font-size: 13px;
+    }
+
+    .home-investment-step small {
+        font-size: 11px;
+    }
+
+    .about {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .about-content {
+        padding: 28px 22px;
+    }
+
+    .about h2 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+    .features {
+        width: 92%;
+        margin: 30px auto 65px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .feature {
+        padding: 23px;
+    }
+
+    /* Página de investimentos */
+    .pagina-interna {
+        width: 92%;
+        min-height: 0;
+        padding: 28px 0 65px;
+    }
+
+    .botao-voltar {
+        margin-bottom: 32px;
+    }
+
+    .page-title {
+        margin-bottom: 28px;
+    }
+
+    .page-title h1 {
+        font-size: 29px;
+        line-height: 1.2;
+    }
+
+    .emoji-investimentos-inline {
+        width: 48px;
+        height: 48px;
+        margin-left: 2px;
+    }
+
+    .page-title > p:not(.label) {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .investir-guia,
+    .investir-passos,
+    .investir-bitcoin {
+        margin-top: 20px;
+        padding: 23px 18px;
+    }
+
+    .investir-guia > h2,
+    .investir-passos-topo h2,
+    .investir-bitcoin h2 {
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .investir-guia-texto,
+    .investir-passos-topo > p:last-child,
+    .investir-bitcoin-conteudo > p {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .investir-etapas,
+    .investir-etapas-resumo {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 22px;
+    }
+
+    .investir-etapa,
+    .investir-etapas-resumo .investir-etapa {
+        min-height: 0;
+        padding: 21px;
+    }
+
+    .investir-etapa h3 {
+        margin: 12px 0 8px;
+        font-size: 17px;
+    }
+
+    .investir-etapa p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .investir-etapa a,
+    .investir-etapas-resumo .investir-etapa a {
+        margin-top: 15px;
+        padding-top: 0;
+    }
+
+    .investment-cards {
+        grid-template-columns: 1fr;
+        gap: 11px;
+        margin-bottom: 25px;
+    }
+
+    .investment-card {
+        min-height: 0;
+        padding: 22px;
+    }
+
+    .investment-card h2 {
+        font-size: 19px;
+    }
+
+    .investment-card > p {
+        font-size: 13px;
+    }
+
+    .investment-detail {
+        margin-top: 20px;
+        padding-top: 17px;
+    }
+
+    .investir-passos-grid {
+        grid-template-columns: 1fr;
+        margin-top: 22px;
+    }
+
+    .investir-passos-grid article {
+        min-height: 0;
+        margin: 0;
+        padding: 19px 0;
+        border-right: 0;
+        border-bottom: 1px solid #18351f;
+    }
+
+    .investir-passos-grid article:last-child {
+        border-bottom: 0;
+    }
+
+    .investir-passos-grid h3 {
+        margin: 9px 0 7px;
+        font-size: 16px;
+    }
+
+    .investir-passos-grid p {
+        font-size: 12px;
+    }
+
+    .investir-bitcoin {
+        min-height: 0;
+        padding: 25px 20px;
+    }
+
+    .investir-bitcoin::after {
+        right: -24px;
+        top: 18px;
+        transform: none;
+        font-size: 105px;
+    }
+
+    .investir-bitcoin-conteudo {
+        max-width: 100%;
+    }
+
+    .investir-bitcoin-botao {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        text-align: center;
+        padding: 14px 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .home-investment-guide {
+        padding: 23px 17px;
+    }
+
+    .home-investment-copy h2 {
+        font-size: 24px;
+    }
+
+    .investir-guia,
+    .investir-passos,
+    .investir-bitcoin {
+        padding: 20px 15px;
+    }
+
+    .investir-etapa,
+    .investment-card {
+        padding: 18px;
+    }
+}
