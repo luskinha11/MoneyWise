@@ -8009,3 +8009,261 @@ body:has(.pagina-conta) {
         padding: 18px;
     }
 }
+
+
+/* =====================================================
+   PÁGINA SOBRE - APRESENTAÇÃO REFINADA
+===================================================== */
+
+.sobre-hero {
+    position: relative;
+    padding: 44px 48px 48px;
+    margin: 0 0 55px;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 88% 12%, rgba(38, 122, 60, .18), transparent 42%),
+        linear-gradient(120deg, #090e0a, #050605 72%);
+    border: 1px solid #18351f;
+}
+
+.sobre-hero::after {
+    content: "MW";
+    position: absolute;
+    right: 35px;
+    bottom: -52px;
+    color: rgba(72, 150, 88, .07);
+    font-size: clamp(130px, 18vw, 240px);
+    font-weight: 800;
+    letter-spacing: -12px;
+    pointer-events: none;
+}
+
+.sobre-hero h1 {
+    position: relative;
+    z-index: 1;
+    max-width: 820px;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.08;
+}
+
+.sobre-hero > p:not(.label) {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+    color: #c4ccc5;
+    line-height: 1.85;
+}
+
+.sobre-hero-link {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    margin-top: 22px;
+    padding: 13px 19px;
+    background: #267a3c;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .4px;
+    transition: .2s ease;
+}
+
+.sobre-hero-link:hover {
+    background: #31964c;
+    transform: translateY(-2px);
+}
+
+.sobre-projeto {
+    margin-top: 0;
+    padding: 42px;
+    background: linear-gradient(145deg, #090d0a, #050605 70%);
+    border: 1px solid #18351f;
+}
+
+.sobre-projeto-intro {
+    max-width: 850px;
+}
+
+.sobre-projeto-intro h2 {
+    max-width: 760px;
+    margin: 12px 0 17px;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(27px, 3.5vw, 38px);
+    line-height: 1.18;
+}
+
+.sobre-projeto-intro > p:not(.label) {
+    max-width: 780px;
+    color: #b9c2bb;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.sobre-recursos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 34px;
+}
+
+.sobre-recurso {
+    min-width: 0;
+    padding: 24px;
+    background: #050605;
+    border: 1px solid #18351f;
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.sobre-recurso:hover {
+    border-color: #267a3c;
+    transform: translateY(-3px);
+}
+
+.sobre-recurso span {
+    color: #31964c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.sobre-recurso h3 {
+    margin: 18px 0 10px;
+    color: #fff;
+    font-size: 18px;
+}
+
+.sobre-recurso p {
+    margin: 0;
+    color: #aeb8b0;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.sobre-projeto-fecho {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-top: 24px;
+    padding-top: 22px;
+    border-top: 1px solid #18351f;
+}
+
+.sobre-sinal {
+    display: grid;
+    place-items: center;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #267a3c;
+    color: #43a95d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+}
+
+.sobre-projeto-fecho p {
+    margin: 0;
+    color: #d5ddd7;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.sobre-contato {
+    margin-top: 35px;
+    padding: 38px;
+    background:
+        radial-gradient(ellipse at 95% 0%, rgba(38, 122, 60, .12), transparent 45%),
+        #080b09;
+    border: 1px solid #18351f;
+}
+
+.sobre-contato-texto h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(26px, 3vw, 34px);
+}
+
+.sobre-contato-texto p:not(.label) {
+    color: #b9c2bb;
+    line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+    .sobre-hero {
+        padding: 36px 30px;
+    }
+
+    .sobre-projeto {
+        padding: 32px 26px;
+    }
+
+    .sobre-recursos {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-recurso {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .sobre-hero {
+        padding: 29px 21px;
+        margin-bottom: 28px;
+    }
+
+    .sobre-hero h1 {
+        font-size: 34px;
+    }
+
+    .sobre-hero > p:not(.label) {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .sobre-hero-link {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+
+    .sobre-projeto {
+        padding: 25px 19px;
+    }
+
+    .sobre-projeto-intro h2 {
+        font-size: 27px;
+    }
+
+    .sobre-projeto-intro > p:not(.label) {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .sobre-recursos {
+        gap: 10px;
+        margin-top: 24px;
+    }
+
+    .sobre-recurso {
+        padding: 20px;
+    }
+
+    .sobre-recurso h3 {
+        margin-top: 13px;
+        font-size: 17px;
+    }
+
+    .sobre-projeto-fecho {
+        align-items: flex-start;
+    }
+
+    .sobre-contato {
+        padding: 25px 19px;
+    }
+
+    .sobre-contato-texto h2 {
+        font-size: 27px;
+    }
+}
+
